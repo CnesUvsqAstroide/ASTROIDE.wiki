@@ -44,4 +44,14 @@ To Do!!
 
 - Optimiser les requêtes : analyse syntaxique et sémantique du langage. Il y a l’optimisation logique et physique (les heuristiques).
 
-- Définir un type tableau multidimensionnel  et des requêtes de manipulation .
+- Définir un type tableau multidimensionnel  et des requêtes de manipulation.
+
+### III. Questions
+* Est ce qu’on doit utiliser le format FITS au lieu du CSV et Parquet?
+
+* Concernant la comparaison entre Spark-FITS et ASTROIDE. Quels critères de comparaison devons nous prendre en considération?
+
+* L’optimisation étant inclue dans ASTROIDE, l’objectif est-il de l’inclure dans Spark-FITS également? 
+
+* Pour l’optimisation physique avec les heuristiques. Avec quels algorithmes vous avez travaillé (Glouton, Recuit simulé, fourmis…)?
+
