@@ -152,7 +152,7 @@ Ainsi, un fichier FITS peut contenir plusieurs en-têtes différents associés �
 ##  3. Mise en oeuvre
 Afin d’intégrer la lecture des fichiers fits à ASTROIDE, nous avons mis en place les étapes suivantes:
 * Ajouter le connecteur spark-fits pour lire le fichier avec l'extension fits.
-* Mettre à jour les fonctions du parseArguments pour accepter un nouveau paramètre up.
+* Mettre à jour les fonctions du parseArguments pour accepter un nouveau paramètre hdu.
 * Changer quelques paramètres dans l’exécution des requêtes:
     1. Ajouter un schéma avant le schéma de paramètre si elle existe (facultatif)
     2. Nous n'avons pas besoin de séparer le schéma si le fichier d'entrée n'est pas un fichier csv.
